@@ -43,8 +43,8 @@ Collecting more badly rated games, or trying non-linear models, could help predi
 
 | File | Content |
 |---|---|
-| `predicting_game_score_Morgane_Arno.ipynb` | Feature engineering, the three models and their evaluation |
-| `predicting_game_score_Morgane_Arno.pdf` | Written report (English) |
+| `predicting_game_score.ipynb` | Feature engineering, the three models and their evaluation |
+| `predicting_game_score.pdf` | Written report (English) |
 
 ## Run it
 
@@ -52,5 +52,5 @@ Download `games_march2025_cleaned.csv` from the [Kaggle dataset](https://www.kag
 
 ```bash
 pip install pandas numpy seaborn matplotlib scikit-learn jupyter
-jupyter notebook predicting_game_score_Morgane_Arno.ipynb
+jupyter notebook predicting_game_score.ipynb
 ```
